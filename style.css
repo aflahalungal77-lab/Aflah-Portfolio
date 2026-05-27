@@ -1,3 +1,191 @@
+
+/* =========================
+   GLOBAL SAFETY FIX
+========================= */
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================
+   TABLET (<= 1024px)
+========================= */
+@media (max-width: 1024px) {
+
+  .hero {
+    padding: 80px 40px;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  nav {
+    padding: 15px 25px;
+  }
+
+  .about,
+  .skills,
+  .projects,
+  .contact,
+  .resume {
+    padding: 80px 40px;
+  }
+
+}
+
+/* =========================
+   MOBILE (<= 768px)
+========================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR FIX */
+  nav ul {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 220px;
+    flex-direction: column;
+    background: rgba(0,0,0,0.95);
+    padding: 20px;
+    display: none;
+    z-index: 999;
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    padding: 120px 20px 60px;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .hero-text h3 {
+    font-size: 18px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .hero-img img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn {
+    width: 200px;
+  }
+
+  /* ABOUT */
+  .about {
+    padding: 70px 20px;
+  }
+
+  .about-text h2 {
+    font-size: 30px;
+  }
+
+  .about-boxes {
+    gap: 10px;
+  }
+
+  .box {
+    width: 45%;
+  }
+
+  /* SKILLS */
+  .skills {
+    padding: 70px 20px;
+  }
+
+  .skills h2 {
+    font-size: 30px;
+  }
+
+  /* PROJECTS */
+  .projects {
+    padding: 70px 20px;
+  }
+
+  .projects h2 {
+    font-size: 30px;
+  }
+
+  /* CONTACT */
+  .contact {
+    padding: 70px 20px;
+  }
+
+  .contact h2 {
+    font-size: 30px;
+  }
+
+  /* RESUME */
+  .resume {
+    padding: 70px 20px;
+  }
+
+  .resume h2 {
+    font-size: 30px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE (<= 480px)
+========================= */
+@media (max-width: 480px) {
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text h3 {
+    font-size: 16px;
+  }
+
+  .hero-img img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .box {
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  nav .logo {
+    font-size: 18px;
+  }
+
+}
 /* =========================
    GOOGLE FONTS
 ========================= */
